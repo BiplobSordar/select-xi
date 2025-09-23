@@ -1,15 +1,16 @@
 import React from "react";
-import logo from "../assets/logo.png"; 
+import logo from "../assets/logo.png";
+import { Facebook,UtilityPole,Twitter } from 'lucide-react';
 
 const Footer = () => {
     return (
         <footer className="bg-gray-900 text-white relative">
-           
+
             <div className="max-w-[1320px] w-[85%] mx-auto px-6 relative">
                 <div className="bg-gradient-to-r from-yellow-600 to-indigo-400 rounded-2xl shadow-xl 
                         p-8 md:p-10 grid md:grid-cols-2 gap-6 items-center 
                         transform -translate-y-1/2 min-h-[300px]">
-                   
+
                     <div>
                         <h1 className="text-2xl md:text-3xl font-bold mb-3">
                             Stay Updated!
@@ -19,7 +20,7 @@ const Footer = () => {
                         </p>
                     </div>
 
-                    
+
                     <div className="flex flex-col sm:flex-row gap-3">
                         <input
                             type="email"
@@ -33,7 +34,7 @@ const Footer = () => {
                 </div>
             </div>
 
-           
+
             <div className=" mx-auto px-6 pt-32 pb-10">
                 <div className="grid grid-cols-1  gap-10 h-[200px] ">
                     <div className="w-full flex  justify-center items-center ">
@@ -42,23 +43,24 @@ const Footer = () => {
                 </div>
 
                 <div className="grid grid-cols-1 md:grid-cols-4 gap-10">
-                  
+
                     <div>
+                        <h2 className="font-semibold text-lg mb-3">About Us</h2>
                         <p className="text-gray-400">
-                            Building the future of fantasy cricket with innovation and passion.
+                            We are a passionate team dedicated to providing the best services to our customers.
                         </p>
                     </div>
 
                     <div>
-                        <h2 className="font-semibold text-lg mb-3">About Us</h2>
+                        <h2 className="font-semibold text-lg mb-3">Our Contact</h2>
                         <ul className="space-y-2 text-gray-400">
-                            <li><a href="#">Our Story</a></li>
-                            <li><a href="#">Careers</a></li>
-                            <li><a href="#">Contact</a></li>
+                            <li><a href="#"> <Facebook /></a></li>
+                            <li><a href="#"> <Twitter/></a></li>
+                            <li><a href="#"> <UtilityPole/></a></li>
                         </ul>
                     </div>
 
-                 
+
                     <div>
                         <h2 className="font-semibold text-lg mb-3">Our Links</h2>
                         <ul className="space-y-2 text-gray-400">
@@ -88,7 +90,7 @@ const Footer = () => {
                 </div>
             </div>
 
-           
+
             <div className="border-t border-gray-700 py-4 text-center text-gray-400 text-sm">
                 © 2024 Your Company. All Rights Reserved.
             </div>
