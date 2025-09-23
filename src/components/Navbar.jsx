@@ -42,7 +42,7 @@ export default function Navbar({balance}) {
               <a href="#">Schedules</a>
             </li>
              <li className="text-gray-600 font-semibold text-[18px]">
-              <button className="btn btn-primary font-bold bg-white flex items-center gap-2 text-gray-800">
+              <button className=" font-bold bg-white rounded-2xl px-5 py-2 shadow-xl  flex items-center gap-2 text-gray-800">
               {balance } Coin
                 <img
                   src={dollerIcon}

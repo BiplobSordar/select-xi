@@ -1,12 +1,12 @@
 import React from "react";
-import logo from "../assets/logo.png"; // replace with your logo
+import logo from "../assets/logo.png"; 
 
 const Footer = () => {
     return (
         <footer className="bg-gray-900 text-white relative">
            
-            <div className="max-w-[1320px] mx-auto px-6 relative">
-                <div className="bg-gradient-to-r from-blue-600 to-indigo-700 rounded-2xl shadow-xl 
+            <div className="max-w-[1320px] w-[85%] mx-auto px-6 relative">
+                <div className="bg-gradient-to-r from-yellow-600 to-indigo-400 rounded-2xl shadow-xl 
                         p-8 md:p-10 grid md:grid-cols-2 gap-6 items-center 
                         transform -translate-y-1/2 min-h-[300px]">
                    
@@ -26,7 +26,7 @@ const Footer = () => {
                             placeholder="Enter your email"
                             className="flex-1 px-4 py-3 rounded-lg text-gray-900 focus:outline-none bg-white"
                         />
-                        <button className="px-6 py-3 bg-gray-900 text-white rounded-lg hover:bg-gray-800 transition font-medium">
+                        <button className="px-6 py-3 bg-yellow-400 text-gray-800 rounded-lg hover:bg-gray-800 hover:text-white transition font-medium">
                             Subscribe
                         </button>
                     </div>
@@ -80,7 +80,7 @@ const Footer = () => {
                                 placeholder="Email"
                                 className="flex-1 px-3 py-2 rounded-lg bg-white text-gray-900 focus:outline-none"
                             />
-                            <button className="px-4 py-2 bg-blue-600  rounded-lg hover:bg-blue-700 transition">
+                            <button className="px-4 py-2 bg-yellow-400 text-gray-800 rounded-lg hover:bg-gray-800 hover:text-white transition">
                                 Go
                             </button>
                         </div>
